@@ -1,0 +1,13 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build:
+    uses: Omerbirsh/discount-shared-workflows/.github/workflows/build.yml@main
